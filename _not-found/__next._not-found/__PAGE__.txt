@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$2"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+13:I[27201,["$2"],"IconMark"]
+:HL["/_next/static/chunks/18k-i_pdyjo7b.css","style"]
+6:X
+9:X
+9:C
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"project","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lead","children":"That page doesn’t exist or has moved."}],["$","p",null,{"className":"actions","children":["$","a",null,{"className":"btn primary","href":"/","children":"Go home"}]}]]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$6"}}]]
+7:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":"$9","s":"$6"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/18k-i_pdyjo7b.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"en","className":"AZPIBa_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"bar","children":[["$","a",null,{"href":"/","className":"bar-name","children":"Steven Liu"}],["$","nav",null,{"aria-label":"Main","children":[["$","a",null,{"href":"/#apps","children":"Apps"}],["$","a",null,{"href":"/#projects","children":"Projects"}],["$","a",null,{"href":"/resume/","children":"Resume"}]]}]]}],["$","main",null,{"id":"main","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","article",null,{"className":"project","children":[["$","h1",null,{"children":"Page not found"}],["$","p",null,{"className":"lead","children":"That page doesn’t exist or has moved."}],["$","p",null,{"className":"actions","children":["$","a",null,{"className":"btn primary","href":"/","children":"Go home"}]}]]}],[]]}]}]]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Steven Liu, Software Engineer"}],["$","meta","1",{"name":"description","content":"Full-stack engineer with a data science background. Currently at Leidos, and building apps of my own on the side."}],["$","meta","2",{"property":"og:title","content":"Steven Liu, Software Engineer"}],["$","meta","3",{"property":"og:description","content":"Full-stack engineer with a data science background. Currently at Leidos, and building apps of my own on the side."}],["$","meta","4",{"property":"og:type","content":"website"}],["$","meta","5",{"name":"twitter:card","content":"summary"}],["$","meta","6",{"name":"twitter:title","content":"Steven Liu, Software Engineer"}],["$","meta","7",{"name":"twitter:description","content":"Full-stack engineer with a data science background. Currently at Leidos, and building apps of my own on the side."}],["$","link","8",{"rel":"icon","href":"/icon.svg?icon.28iv0icd35kmt.svg","sizes":"any","type":"image/svg+xml"}],["$","$L13","9",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@14","v":null,"s":"$6"}},"a":"$@15","u":"$@16","b":"oS4tOCxrMiTdjUPj2FgwO"}
+d:null
+6:300
+16:true
+6:C
+15:0
+8:"$undefined"
+5:"$undefined"
+14:"$undefined"
+e:"$undefined"

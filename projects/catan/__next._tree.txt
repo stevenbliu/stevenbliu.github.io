@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/18k-i_pdyjo7b.css","style"]
+:HL["/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/apps/catan.webp","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"catan","s":[]},"h":65632,"c":"$Q3"}]]
+1:[["children",{"s":"projects","h":131168,"c":"$Q2"}]]
+0:{"b":"oS4tOCxrMiTdjUPj2FgwO","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

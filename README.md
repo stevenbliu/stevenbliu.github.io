@@ -1,2 +1,3 @@
-# sdevinl.github.io
-Just a website. Contains projects. Ways to access projects. My resume, contact details. Professional social media links.
+# stevenbliu.github.io
+
+Built site for https://stevenbliu.github.io. The source is in the Personal-Website repository.
