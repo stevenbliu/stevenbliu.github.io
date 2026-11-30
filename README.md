@@ -1,3 +1,3 @@
 # stevenbliu.github.io
 
-Built site for https://stevenbliu.github.io. The source is in the Personal-Website repository.
+Redirects to https://personal-website-tau-rose-51.vercel.app. The source is in the Personal-Website repository.
